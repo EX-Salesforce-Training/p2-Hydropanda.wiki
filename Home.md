@@ -26,3 +26,8 @@ Implement Service Cloud (10%)
 Sales Cloud (Optional) 1 WORKDAY  
 Implement Sales Cloud (10%)  
 13 - 8 hours  
+
+APIs  
+https://api.nasa.gov (Overview)  
+https://api.nasa.gov/planetary/apod?api_key=DEMO_KEY&hd=true&date= (YYYY-MM-DD)
+https://ssd-api.jpl.nasa.gov/doc/nhats.html (Near-Earth Objects)  
