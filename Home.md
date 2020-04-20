@@ -29,5 +29,5 @@ Implement Sales Cloud (10%)
 
 APIs  
 https://api.nasa.gov (Overview)  
-https://api.nasa.gov/planetary/apod?api_key=DEMO_KEY&hd=true&date= (YYYY-MM-DD)
+https://api.nasa.gov/planetary/apod?api_key=DEMO_KEY&hd=true&date= (YYYY-MM-DD) min date June 16, 1995
 https://ssd-api.jpl.nasa.gov/doc/nhats.html (Near-Earth Objects)  
