@@ -13,13 +13,13 @@ Must interact with the database. (5%)
 Well-styled (15%)  
 8 - 5 hours  
   
-Process Automation (Optional) 1 WORKDAY  
+Process Automation (Optional) 0.5 WORKDAYS  
 Make use of a Flow in your UI. (7%)  
 5 - 3 hours  
 Make use of a Workflow, or Process (5%)  
 3 - 1 hour  
   
-Service Cloud (Optional) 1 WORKDAY  
+Service Cloud (Optional) 0.5 WORKDAYS  
 Implement Service Cloud (10%)  
 8 - 5 hours  
   
