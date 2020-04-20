@@ -1,7 +1,7 @@
 Welcome to the p2-Hydropanda wiki!  
 Create a community Use lightning to create a custom UI  
   
-CORE (Required) 5 WORKDAYS  
+CORE (Required) 4 WORKDAYS  
 Create a lightning community accessible by external users. (10%)  
 5 - 3 hours  
 Create an interactive experience using Aura Components. (30%)  
